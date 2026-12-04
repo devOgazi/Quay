@@ -1,20 +1,15 @@
 {
   "targets": {
     "api": {
-      "consecutiveFailures": 221,
+      "consecutiveFailures": 222,
       "lastStatus": "down",
-      "lastCheckedAt": "2026-12-03T03:07:08.975Z",
+      "lastCheckedAt": "2026-12-04T04:10:58.476Z",
       "today": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "up": 0,
         "down": 1
       },
       "history": [
-        {
-          "date": "2026-09-04",
-          "up": 0,
-          "down": 8
-        },
         {
           "date": "2026-09-05",
           "up": 5,
@@ -459,6 +454,11 @@
           "date": "2026-12-02",
           "up": 0,
           "down": 1
+        },
+        {
+          "date": "2026-12-03",
+          "up": 0,
+          "down": 1
         }
       ],
       "lastError": "https://quay-api.onrender.com/health -> HTTP 503"
@@ -466,18 +466,13 @@
     "web": {
       "consecutiveFailures": 0,
       "lastStatus": "up",
-      "lastCheckedAt": "2026-12-03T03:07:09.042Z",
+      "lastCheckedAt": "2026-12-04T04:10:58.702Z",
       "today": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "up": 1,
         "down": 0
       },
       "history": [
-        {
-          "date": "2026-09-04",
-          "up": 8,
-          "down": 0
-        },
         {
           "date": "2026-09-05",
           "up": 8,
@@ -922,25 +917,25 @@
           "date": "2026-12-02",
           "up": 1,
           "down": 0
+        },
+        {
+          "date": "2026-12-03",
+          "up": 1,
+          "down": 0
         }
       ],
       "lastError": null
     },
     "synthetic": {
-      "consecutiveFailures": 1240,
+      "consecutiveFailures": 1241,
       "lastStatus": "down",
-      "lastCheckedAt": "2026-12-03T03:07:09.165Z",
+      "lastCheckedAt": "2026-12-04T04:10:58.804Z",
       "today": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "up": 0,
         "down": 1
       },
       "history": [
-        {
-          "date": "2026-09-04",
-          "up": 0,
-          "down": 8
-        },
         {
           "date": "2026-09-05",
           "up": 0,
@@ -1383,6 +1378,11 @@
         },
         {
           "date": "2026-12-02",
+          "up": 0,
+          "down": 1
+        },
+        {
+          "date": "2026-12-03",
           "up": 0,
           "down": 1
         }
