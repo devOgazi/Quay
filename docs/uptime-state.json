@@ -1,20 +1,15 @@
 {
   "targets": {
     "api": {
-      "consecutiveFailures": 16,
+      "consecutiveFailures": 17,
       "lastStatus": "down",
-      "lastCheckedAt": "2026-12-30T21:35:34.739Z",
+      "lastCheckedAt": "2026-12-31T01:55:31.463Z",
       "today": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "up": 0,
-        "down": 4
+        "down": 1
       },
       "history": [
-        {
-          "date": "2026-10-01",
-          "up": 4,
-          "down": 1
-        },
         {
           "date": "2026-10-02",
           "up": 2,
@@ -459,6 +454,11 @@
           "date": "2026-12-29",
           "up": 0,
           "down": 3
+        },
+        {
+          "date": "2026-12-30",
+          "up": 0,
+          "down": 4
         }
       ],
       "lastError": "This operation was aborted"
@@ -466,18 +466,13 @@
     "web": {
       "consecutiveFailures": 0,
       "lastStatus": "up",
-      "lastCheckedAt": "2026-12-30T21:35:35.015Z",
+      "lastCheckedAt": "2026-12-31T01:55:31.722Z",
       "today": {
-        "date": "2026-12-30",
-        "up": 4,
+        "date": "2026-12-31",
+        "up": 1,
         "down": 0
       },
       "history": [
-        {
-          "date": "2026-10-01",
-          "up": 5,
-          "down": 0
-        },
         {
           "date": "2026-10-02",
           "up": 5,
@@ -921,26 +916,26 @@
         {
           "date": "2026-12-29",
           "up": 3,
+          "down": 0
+        },
+        {
+          "date": "2026-12-30",
+          "up": 4,
           "down": 0
         }
       ],
       "lastError": null
     },
     "synthetic": {
-      "consecutiveFailures": 1328,
+      "consecutiveFailures": 1329,
       "lastStatus": "down",
-      "lastCheckedAt": "2026-12-30T21:35:50.016Z",
+      "lastCheckedAt": "2026-12-31T01:55:46.723Z",
       "today": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "up": 0,
-        "down": 4
+        "down": 1
       },
       "history": [
-        {
-          "date": "2026-10-01",
-          "up": 0,
-          "down": 5
-        },
         {
           "date": "2026-10-02",
           "up": 0,
@@ -1385,6 +1380,11 @@
           "date": "2026-12-29",
           "up": 0,
           "down": 3
+        },
+        {
+          "date": "2026-12-30",
+          "up": 0,
+          "down": 4
         }
       ],
       "lastError": "This operation was aborted"
